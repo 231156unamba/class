@@ -51,7 +51,7 @@
 
     <div class="contenedor">
         <a href="admin/dashboard_admin.php" class="btn">ADMIN</a>
-        <a href="cliente/" class="btn">CLIENTE</a>
+        <a href="cliente/dashboard_cliente.php " class="btn">CLIENTE</a>
         <a href="conductor/" class="btn">CONDUCTOR</a>
     </div>
 
